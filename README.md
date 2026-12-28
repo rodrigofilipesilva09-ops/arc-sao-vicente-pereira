@@ -1,4 +1,4 @@
-# arc-sao-vicente-pereira[README.md](https://github.com/user-attachments/files/36940204/README.md)
+[README.md](https://github.com/user-attachments/files/36940204/README.md)
 # Website do A.R.C. São Vicente Pereir
 Website do clube de futebol **A.R.C. São Vicente Pereira** (Associação Recreativa e Cultural de São Vicente Pereira), de São Vicente de Pereira Jusã, Ovar, fundado em 1976.
 
