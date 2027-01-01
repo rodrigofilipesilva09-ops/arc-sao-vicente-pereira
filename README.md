@@ -1,5 +1,5 @@
-[README.md](https://github.com/user-attachments/files/36940204/README.md)
-# Website do A.R.C. São Vicente Pereir
+# Website do A.R.C. São Vicente Pereira
+
 Website do clube de futebol **A.R.C. São Vicente Pereira** (Associação Recreativa e Cultural de São Vicente Pereira), de São Vicente de Pereira Jusã, Ovar, fundado em 1976.
 
 Projeto desenvolvido no âmbito do **Módulo 16 – Projeto de Software** do Curso Profissional Técnico de Gestão e Programação de Sistemas Informáticos (PAP).
@@ -20,10 +20,7 @@ HTML, CSS e JavaScript, sem bibliotecas externas. É uma aplicação de página 
 
 ## Como abrir o site
 
-1. Descarregar ou clonar o repositório:
-   ```bash
-   git clone https://github.com/<utilizador>/<repositorio>.git
-   ```
+1. Descarregar ou clonar o repositório.
 2. Abrir o ficheiro `index.html` no navegador (Chrome, Edge ou Firefox).
 
 Não é preciso instalar nada nem ter Internet.
@@ -38,8 +35,7 @@ Não é preciso instalar nada nem ter Internet.
 | `imagens.js` | Emblema e fotografias embutidos em base64 |
 | `app.js` | Funções auxiliares, páginas e navegação |
 
-## Como atualizar os dados[imagens.js](https://github.com/user-attachments/files/37076803/imagens.js)
-
+## Como atualizar os dados
 
 Todos os dados estão em `dados.js`. Para atualizar um resultado, alterar os campos `res` e `est` do jogo na lista `JOGOS`. Para acrescentar uma notícia, juntar um bloco à lista `NOTICIAS`.
 
@@ -47,6 +43,7 @@ Todos os dados estão em `dados.js`. Para atualizar um resultado, alterar os cam
 
 Protótipo funcional do *front-end* (TP1). Previsto para a fase seguinte:
 
+- [ ] Base de dados e painel de administração
 - [ ] Fotografias de equipas e jogadores, com autorização
 - [ ] Jogos e classificações dos escalões Sub-10, Sub-8 e Sub-6
 
@@ -57,12 +54,6 @@ Dos atletas menores de idade são publicados apenas o primeiro e o último nome.
 ## Fontes dos dados
 
 Federação Portuguesa de Futebol (resultados.fpf.pt), AFA TV, Zerozero e fotografias e emblema fornecidos pelo clube.
-
-[index.html](https://github.com/user-attachments/files/37076812/index.html)
-[style.css](https://github.com/user-attachments/files/37076810/style.css)
-[app.js](https://github.com/user-attachments/files/37076809/app.js)
-[dados.js](https://github.com/user-attachments/files/37076807/dados.js)
-
 
 ## Autor
 
