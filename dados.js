@@ -1,0 +1,258 @@
+/* =====================================================================
+   dados.js  –  TODOS OS DADOS DO SITE
+   Para atualizar o site, edita só este ficheiro.
+   Fontes: ficheiros do clube, FPF, AFA TV.
+   ===================================================================== */
+
+/* ---- Ficha do clube ---- */
+const CLUB={nome:"Associação Recreativa e Cultural de São Vicente Pereira",fund:"3 de maio de 1976",campo:"Campo Dr. Oliveira Santos",lot:"cerca de 1000 lugares",assoc:"AF Aveiro",fpf:"1935",pres:"Gino Azevedo",alc:"Os Corvos",morada:"Rua Parque Desportivo, 3880-882 São Vicente de Pereira Jusã, Ovar",email:"arcsvicentep@hotmail.com"};
+
+const SENIOR="Seniores";
+const COMP={sen:"Campeonato SABSEG 2026/27",s23:"Sub-23 (2025/26)"};
+
+/* ---- Jogos ----
+   eq: equipa | comp: competição | data: AAAA-MM-DD | res: "golos casa-golos fora"
+   est: "Terminado", "Por realizar" ou "Adiado" | nota: jornada.
+   Para acrescentar um jogo, copia uma linha e altera os campos. */
+const JOGOS=[
+  {"eq": "Seniores", "comp": "Campeonato SABSEG 2026/27", "data": "2026-09-06", "hora": "17:00", "casa": "S. Vicente Pereira", "fora": "Ad Valonguense", "res": "1-0", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 1"},
+  {"eq": "Seniores", "comp": "Campeonato SABSEG 2026/27", "data": "2026-09-13", "hora": "15:30", "casa": "Sc Fermentelos", "fora": "S. Vicente Pereira", "res": "2-0", "est": "Terminado", "loc": "Parque Desp Constantino Marques Duarte", "nota": "Jornada 2"},
+  {"eq": "Sub-13", "comp": "Campeonato Distrital Sub-13 Futebol de 9", "data": "2026-09-19", "hora": "09:00", "casa": "S. Vicente Pereira", "fora": "A.C. Cucujães", "res": "0-4", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 1"},
+  {"eq": "Sub-23", "comp": "Taça Esperanças Sub-23", "data": "2026-09-19", "hora": "15:30", "casa": "S. Vicente Pereira", "fora": "Cd Tarei", "res": "3-3", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 1"},
+  {"eq": "Seniores", "comp": "Campeonato SABSEG 2026/27", "data": "2026-09-20", "hora": "15:30", "casa": "S. Vicente Pereira", "fora": "Sc Vista Alegre", "res": "2-1", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 3"},
+  {"eq": "Seniores", "comp": "Campeonato SABSEG 2026/27", "data": "2026-09-26", "hora": "15:30", "casa": "Recreio Desp. Águeda", "fora": "S. Vicente Pereira", "res": "1-1", "est": "Terminado", "loc": "Estádio Municipal Águeda", "nota": "Jornada 4"},
+  {"eq": "Sub-17", "comp": "Campeonato Distrital de Honra Sub-17", "data": "2026-09-27", "hora": "09:00", "casa": "S. Vicente Pereira", "fora": "Ud Fermedo", "res": "2-5", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 1"},
+  {"eq": "Sub-13", "comp": "Campeonato Distrital Sub-13 Futebol de 9", "data": "2026-10-03", "hora": "09:00", "casa": "Ccr Válega", "fora": "S. Vicente Pereira", "res": "5-1", "est": "Terminado", "loc": "Complexo Desportivo Sargacal", "nota": "Jornada 3"},
+  {"eq": "Sub-19", "comp": "Campeonato Distrital 1.ª Divisão Sub-19", "data": "2026-10-03", "hora": "15:00", "casa": "S. Vicente Pereira", "fora": "Gd Milheiroense", "res": "2-0", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 1"},
+  {"eq": "Sub-23", "comp": "Taça Esperanças Sub-23", "data": "2026-10-03", "hora": "15:30", "casa": "Fc Bom Sucesso", "fora": "S. Vicente Pereira", "res": "1-1", "est": "Terminado", "loc": "Campo Costeira", "nota": "Jornada 3"},
+  {"eq": "Sub-17", "comp": "Campeonato Distrital de Honra Sub-17", "data": "2026-10-04", "hora": "09:00", "casa": "Fc Cesarense", "fora": "S. Vicente Pereira", "res": "4-0", "est": "Terminado", "loc": "Campo Treinos Fc Cesarense Nº 2", "nota": "Jornada 2"},
+  {"eq": "Sub-15", "comp": "Campeonato Distrital 1.ª Divisão Sub-15", "data": "2026-10-04", "hora": "11:30", "casa": "A.C. Cucujães \"B\"", "fora": "S. Vicente Pereira", "res": "1-7", "est": "Terminado", "loc": "Complexo Desp. Municipal Vila Cucujães", "nota": "Jornada 1"},
+  {"eq": "Seniores", "comp": "Campeonato SABSEG 2026/27", "data": "2026-10-04", "hora": "15:30", "casa": "S. Vicente Pereira", "fora": "Adc Lobão", "res": "0-0", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 5"},
+  {"eq": "Sub-13", "comp": "Campeonato Distrital Sub-13 Futebol de 9", "data": "2026-10-10", "hora": "09:00", "casa": "S. Vicente Pereira", "fora": "Sc Alba", "res": "3-7", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 4"},
+  {"eq": "Sub-19", "comp": "Campeonato Distrital 1.ª Divisão Sub-19", "data": "2026-10-10", "hora": "14:30", "casa": "Mosteirô Fc", "fora": "S. Vicente Pereira", "res": "4-4", "est": "Terminado", "loc": "Parque Jogos Santo Andre", "nota": "Jornada 2"},
+  {"eq": "Seniores", "comp": "Campeonato SABSEG 2026/27", "data": "2026-10-10", "hora": "15:30", "casa": "Relâmpago Ufc Nogueirense", "fora": "S. Vicente Pereira", "res": "0-4", "est": "Terminado", "loc": "Parque Da Concórdia", "nota": "Jornada 6"},
+  {"eq": "Sub-15", "comp": "Campeonato Distrital 1.ª Divisão Sub-15", "data": "2026-10-10", "hora": "17:30", "casa": "S. Vicente Pereira", "fora": "Fc Cesarense", "res": "2-1", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 2"},
+  {"eq": "Sub-17", "comp": "Campeonato Distrital de Honra Sub-17", "data": "2026-10-11", "hora": "09:00", "casa": "S. Vicente Pereira", "fora": "Sc Bustelo", "res": "1-10", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 1"},
+  {"eq": "Sub-23", "comp": "Campeonato Distrital 2.ª Divisão (Sub-23)", "data": "2026-10-11", "hora": "18:30", "casa": "Aa Avanca \"B\"", "fora": "S. Vicente Pereira", "res": "2-0", "est": "Terminado", "loc": "Campo Nº.3 P.Desp.A.A.Avanca", "nota": "Jornada 1"},
+  {"eq": "Sub-13", "comp": "Campeonato Distrital Sub-13 Futebol de 9", "data": "2026-10-17", "hora": "09:00", "casa": "Fc Cesarense", "fora": "S. Vicente Pereira", "res": "4-1", "est": "Terminado", "loc": "Campo Treinos Fc Cesarense Nº 2", "nota": "Jornada 5"},
+  {"eq": "Sub-23", "comp": "Campeonato Distrital 2.ª Divisão (Sub-23)", "data": "2026-10-17", "hora": "15:30", "casa": "S. Vicente Pereira", "fora": "Crc Rocas Vouga", "res": "0-4", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 2"},
+  {"eq": "Sub-19", "comp": "Campeonato Distrital 1.ª Divisão Sub-19", "data": "2026-10-17", "hora": "17:30", "casa": "S. Vicente Pereira", "fora": "Cd Tarei", "res": "3-0", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 3"},
+  {"eq": "Sub-17", "comp": "Campeonato Distrital de Honra Sub-17", "data": "2026-10-17", "hora": "17:30", "casa": "Cf U. Lamas Formação \"B\"", "fora": "S. Vicente Pereira", "res": "6-1", "est": "Terminado", "loc": "Cf União De Lamas Ff - Campo Recumas", "nota": "Jornada 4"},
+  {"eq": "Sub-15", "comp": "Campeonato Distrital 1.ª Divisão Sub-15", "data": "2026-10-18", "hora": "11:30", "casa": "Cl. Estrela Azul", "fora": "S. Vicente Pereira", "res": "0-8", "est": "Terminado", "loc": "Campo Jogos Estrela Azul", "nota": "Jornada 3"},
+  {"eq": "Seniores", "comp": "Campeonato SABSEG 2026/27", "data": "2026-10-18", "hora": "15:30", "casa": "S. Vicente Pereira", "fora": "Juv. Desp. Carregosense", "res": "3-1", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 7"},
+  {"eq": "Sub-13", "comp": "Campeonato Distrital Sub-13 Futebol de 9", "data": "2026-10-24", "hora": "09:00", "casa": "S. Vicente Pereira", "fora": "Cl. Estrela Azul", "res": "1-5", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 6"},
+  {"eq": "Sub-19", "comp": "Campeonato Distrital 1.ª Divisão Sub-19", "data": "2026-10-24", "hora": "15:00", "casa": "Juv. Desp. Carregosense", "fora": "S. Vicente Pereira", "res": "2-3", "est": "Terminado", "loc": "Campo Dr Teixeira Silva", "nota": "Jornada 4"},
+  {"eq": "Sub-15", "comp": "Campeonato Distrital 1.ª Divisão Sub-15", "data": "2026-10-25", "hora": "11:00", "casa": "S. Vicente Pereira", "fora": "Casa Benfica Em Albergaria-A-Velha \"B\"", "res": "9-3", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 4"},
+  {"eq": "Seniores", "comp": "Campeonato SABSEG 2026/27", "data": "2026-10-25", "hora": "15:30", "casa": "Cd Estarreja", "fora": "S. Vicente Pereira", "res": "1-0", "est": "Terminado", "loc": "Estádio Do Clube Desportivo De Estarreja", "nota": "Jornada 8"},
+  {"eq": "Sub-23", "comp": "Campeonato Distrital 2.ª Divisão (Sub-23)", "data": "2026-10-25", "hora": "18:00", "casa": "Sc Alba \"B\"", "fora": "S. Vicente Pereira", "res": "0-1", "est": "Terminado", "loc": "Estádio Munic Antº Augusto Martins Pereira", "nota": "Jornada 3"},
+  {"eq": "Sub-17", "comp": "Campeonato Distrital de Honra Sub-17", "data": "2026-10-28", "hora": "19:45", "casa": "S. Vicente Pereira", "fora": "Sc Esmoriz", "res": "1-7", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 5"},
+  {"eq": "Sub-13", "comp": "Campeonato Distrital Sub-13 Futebol de 9", "data": "2026-10-31", "hora": "09:30", "casa": "Severfintas", "fora": "S. Vicente Pereira", "res": "6-2", "est": "Terminado", "loc": "Estádio Municipal Sever Vouga - 5495", "nota": "Jornada 7"},
+  {"eq": "Sub-23", "comp": "Campeonato Distrital 2.ª Divisão (Sub-23)", "data": "2026-10-31", "hora": "15:30", "casa": "S. Vicente Pereira", "fora": "Ad Santiais", "res": "3-1", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 4"},
+  {"eq": "Sub-19", "comp": "Campeonato Distrital 1.ª Divisão Sub-19", "data": "2026-10-31", "hora": "17:30", "casa": "S. Vicente Pereira", "fora": "Cdc Macieira Cambra", "res": "4-1", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 5"},
+  {"eq": "Sub-17", "comp": "Campeonato Distrital de Honra Sub-17", "data": "2026-10-31", "hora": "17:30", "casa": "Cd Paços Brandão", "fora": "S. Vicente Pereira", "res": "10-0", "est": "Terminado", "loc": "Estádio D Zulmira Sá E Silva", "nota": "Jornada 6"},
+  {"eq": "Sub-15", "comp": "Campeonato Distrital 1.ª Divisão Sub-15", "data": "2026-11-01", "hora": "11:30", "casa": "Cd Loureiro", "fora": "S. Vicente Pereira", "res": "2-13", "est": "Terminado", "loc": "Campo A.R.C.Loureiro", "nota": "Jornada 5"},
+  {"eq": "Seniores", "comp": "Campeonato SABSEG 2026/27", "data": "2026-11-01", "hora": "15:30", "casa": "S. Vicente Pereira", "fora": "Gd São Roque", "res": "2-4", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 9"},
+  {"eq": "Sub-13", "comp": "Campeonato Distrital Sub-13 Futebol de 9", "data": "2026-11-07", "hora": "09:00", "casa": "A.C. Cucujães", "fora": "S. Vicente Pereira", "res": "4-0", "est": "Terminado", "loc": "Complexo Desp. Municipal Vila Cucujães", "nota": "Jornada 8"},
+  {"eq": "Sub-19", "comp": "Campeonato Distrital 1.ª Divisão Sub-19", "data": "2026-11-07", "hora": "15:00", "casa": "Fc Pinheirense", "fora": "S. Vicente Pereira", "res": "0-6", "est": "Terminado", "loc": "Estadio Jaime Rocha", "nota": "Jornada 6"},
+  {"eq": "Sub-17", "comp": "Campeonato Distrital de Honra Sub-17", "data": "2026-11-07", "hora": "15:30", "casa": "S. Vicente Pereira", "fora": "Fc Arouca", "res": "0-9", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 7"},
+  {"eq": "Sub-15", "comp": "Campeonato Distrital 1.ª Divisão Sub-15", "data": "2026-11-08", "hora": "11:00", "casa": "S. Vicente Pereira", "fora": "Sm Murtoense", "res": "7-0", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 6"},
+  {"eq": "Seniores", "comp": "Campeonato SABSEG 2026/27", "data": "2026-11-08", "hora": "15:00", "casa": "Ad Argoncilhe", "fora": "S. Vicente Pereira", "res": "4-1", "est": "Terminado", "loc": "Campo Do Centro Social De Argoncilhe", "nota": "Jornada 10"},
+  {"eq": "Sub-23", "comp": "Campeonato Distrital 2.ª Divisão (Sub-23)", "data": "2026-11-08", "hora": "15:30", "casa": "Ccr Válega", "fora": "S. Vicente Pereira", "res": "7-0", "est": "Terminado", "loc": "Complexo Desportivo Sargacal", "nota": "Jornada 5"},
+  {"eq": "Sub-23", "comp": "Campeonato Distrital 2.ª Divisão (Sub-23)", "data": "2026-11-14", "hora": "15:30", "casa": "S. Vicente Pereira", "fora": "F. I. D. E. C.", "res": "1-2", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 6"},
+  {"eq": "Sub-15", "comp": "Campeonato Distrital 1.ª Divisão Sub-15", "data": "2026-11-14", "hora": "16:30", "casa": "Ad Ovarense Fut. \"B\"", "fora": "S. Vicente Pereira", "res": "2-3", "est": "Terminado", "loc": "Campo Nº 1 Centro Formação Ovar", "nota": "Jornada 7"},
+  {"eq": "Sub-19", "comp": "Campeonato Distrital 1.ª Divisão Sub-19", "data": "2026-11-14", "hora": "17:30", "casa": "S. Vicente Pereira", "fora": "Ade Rui Dolores", "res": "1-1", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 7"},
+  {"eq": "Sub-17", "comp": "Campeonato Distrital de Honra Sub-17", "data": "2026-11-15", "hora": "09:00", "casa": "Ud Oliveirense \"B\"", "fora": "S. Vicente Pereira", "res": "11-0", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 8"},
+  {"eq": "Seniores", "comp": "Campeonato SABSEG 2026/27", "data": "2026-11-15", "hora": "15:30", "casa": "S. Vicente Pereira", "fora": "Oliveira Bairro Sc", "res": "2-0", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 11"},
+  {"eq": "Sub-13", "comp": "Campeonato Distrital Sub-13 Futebol de 9", "data": "2026-11-21", "hora": "11:30", "casa": "S. Vicente Pereira", "fora": "Ccr Válega", "res": "2-1", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 10"},
+  {"eq": "Sub-17", "comp": "Campeonato Distrital de Honra Sub-17", "data": "2026-11-21", "hora": "17:30", "casa": "Sc S. João Ver", "fora": "S. Vicente Pereira", "res": "5-1", "est": "Terminado", "loc": "Complexo Desportivo Ervedal", "nota": "Jornada 9"},
+  {"eq": "Sub-15", "comp": "Campeonato Distrital 1.ª Divisão Sub-15", "data": "2026-11-22", "hora": "11:00", "casa": "S. Vicente Pereira", "fora": "Gd Milheiroense", "res": "20-0", "est": "Terminado", "loc": "Campo Dr Oliveira Santos", "nota": "Jornada 8"},
+  {"eq": "Seniores", "comp": "Campeonato SABSEG 2026/27", "data": "2026-11-22", "hora": "15:30", "casa": "Fiães Sc", "fora": "S. Vicente Pereira", "res": "7-1", "est": "Terminado", "loc": "Estádio Bolhão", "nota": "Jornada 12"},
+  {"eq": "Sub-23", "comp": "Campeonato Distrital 2.ª Divisão (Sub-23)", "data": "2026-11-22", "hora": "15:30", "casa": "Fc Bom Sucesso", "fora": "S. Vicente Pereira", "res": "1-3", "est": "Terminado", "loc": "Campo Costeira", "nota": "Jornada 7"},
+  {"eq": "Seniores", "comp": "Campeonato SABSEG 2026/27", "data": "2026-11-29", "hora": "15:30", "casa": "UD Mourisquense", "fora": "S. Vicente Pereira", "res": "", "est": "Por realizar", "loc": "Campo da UD Mourisquense (a confirmar)", "nota": "Jornada 13"},
+];
+
+/* ---- Classificações ----
+   Cada linha: [posição, clube, J, V, E, D, GM, GS, Pontos] */
+const CL={
+  "Campeonato SABSEG 2026/27": [
+    ["1", "Ad Argoncilhe", 12, 8, 2, 2, 24, 10, 26],
+    ["2", "Adc Lobão", 12, 6, 5, 1, 23, 16, 23],
+    ["3", "Fiães Sc", 12, 6, 3, 3, 24, 12, 21],
+    ["4", "Anadia Fc- Futebol Sad", 12, 5, 6, 1, 20, 9, 21],
+    ["5", "Recreio Desp. Águeda", 12, 5, 5, 2, 20, 12, 20],
+    ["6", "Sc Fermentelos", 12, 6, 2, 4, 18, 16, 20],
+    ["7", "Fc Cesarense", 12, 5, 4, 3, 19, 15, 19],
+    ["8", "Cd Estarreja", 12, 5, 4, 3, 13, 13, 19],
+    ["9", "Gd São Roque", 12, 5, 3, 4, 28, 25, 18],
+    ["10", "Sc Espinho - Futebol Sduq", 12, 4, 6, 2, 14, 10, 18],
+    ["11", "S. Vicente Pereira", 12, 5, 2, 5, 17, 21, 17],
+    ["12", "Cd Paços Brandão", 12, 4, 4, 4, 15, 17, 16],
+    ["13", "Sc Vista Alegre", 12, 2, 5, 5, 14, 18, 11],
+    ["14", "Oliveira Bairro Sc", 12, 2, 4, 6, 20, 25, 10],
+    ["15", "Ad Valonguense", 12, 2, 3, 7, 15, 24, 9],
+    ["16", "Ud Mourisquense", 12, 1, 5, 6, 14, 24, 8],
+    ["17", "Relâmpago Ufc Nogueirense", 12, 1, 4, 7, 10, 29, 7],
+    ["18", "Juv. Desp. Carregosense", 12, 1, 3, 8, 16, 28, 6],
+  ],
+  "Taça Esperanças Sub-23": [
+    ["1", "Crc Rocas Vouga", 2, 2, 0, 0, 7, 3, 6],
+    ["2", "Cd Tarei", 3, 1, 1, 1, 5, 5, 4],
+    ["3", "A.C. Cucujães", 2, 1, 0, 1, 3, 5, 3],
+    ["4", "S. Vicente Pereira", 2, 0, 2, 0, 4, 4, 2],
+    ["5", "Fc Bom Sucesso", 3, 0, 1, 2, 3, 5, 1],
+  ],
+  "Campeonato Distrital 2.ª Divisão (Sub-23)": [
+    ["1", "Crc Rocas Vouga", 7, 7, 0, 0, 32, 2, 21],
+    ["2", "Ccr Válega", 6, 5, 1, 0, 26, 4, 16],
+    ["3", "Cd Loureiro", 6, 5, 0, 1, 26, 6, 15],
+    ["4", "Sc Bustelo", 7, 4, 2, 1, 17, 7, 14],
+    ["5", "F. I. D. E. C.", 6, 3, 2, 1, 9, 10, 11],
+    ["6", "Aa Avanca \"B\"", 6, 3, 1, 2, 9, 10, 10],
+    ["7", "S. Vicente Pereira", 7, 3, 0, 4, 8, 17, 9],
+    ["8", "Sc Alba \"B\"", 7, 2, 1, 4, 6, 22, 7],
+    ["9", "Sm Murtoense", 6, 2, 1, 3, 7, 16, 7],
+    ["10", "Ad Santiais", 7, 1, 1, 5, 8, 19, 4],
+    ["11", "Fc Bom Sucesso", 6, 1, 0, 5, 7, 14, 3],
+    ["12", "Gd Beira-Vouga", 6, 1, 0, 5, 8, 17, 3],
+    ["13", "N.E.G.E.", 7, 0, 1, 6, 4, 23, 1],
+  ],
+  "Campeonato Distrital 1.ª Divisão Sub-19": [
+    ["1", "S. Vicente Pereira", 7, 5, 2, 0, 23, 8, 17],
+    ["2", "Florgrade Fc", 7, 5, 1, 1, 21, 9, 16],
+    ["3", "Ad Argoncilhe", 7, 4, 2, 1, 19, 10, 14],
+    ["4", "Ja Rio Meão", 6, 4, 1, 1, 12, 7, 13],
+    ["5", "Fc Pinheirense", 7, 2, 3, 2, 8, 14, 9],
+    ["6", "Mosteirô Fc", 7, 2, 3, 2, 15, 17, 9],
+    ["7", "Cd Tarei", 6, 2, 2, 2, 9, 10, 8],
+    ["8", "Gd Milheiroense", 6, 2, 1, 3, 13, 11, 7],
+    ["9", "Cf U. Lamas Formação \"B\"", 7, 1, 4, 2, 8, 9, 7],
+    ["10", "Juv. Desp. Carregosense", 7, 0, 3, 4, 8, 13, 3],
+    ["11", "Ade Rui Dolores", 6, 0, 3, 3, 4, 11, 3],
+    ["12", "Cdc Macieira Cambra", 7, 0, 1, 6, 5, 26, 1],
+  ],
+  "Campeonato Distrital de Honra Sub-17": [
+    ["1", "Sc Bustelo", 9, 8, 0, 1, 32, 14, 24],
+    ["2", "Cd Paços Brandão", 9, 6, 3, 0, 30, 10, 21],
+    ["3", "Ud Oliveirense \"B\"", 9, 7, 0, 2, 49, 6, 21],
+    ["4", "Fc Arouca", 9, 5, 1, 3, 26, 15, 16],
+    ["5", "Fc Cesarense", 9, 5, 0, 4, 25, 23, 15],
+    ["6", "Florgrade Fc", 8, 5, 0, 3, 31, 13, 15],
+    ["7", "Fiães Sc \"B\"", 8, 4, 1, 3, 23, 20, 13],
+    ["8", "Ja Rio Meão", 9, 4, 1, 4, 22, 22, 13],
+    ["9", "Sc S. João Ver", 9, 3, 2, 4, 23, 22, 11],
+    ["10", "Aac Marfoot Silvalde", 9, 3, 1, 5, 17, 19, 10],
+    ["11", "Cf U. Lamas Formação \"B\"", 9, 3, 1, 5, 26, 32, 10],
+    ["12", "Sc Esmoriz", 9, 2, 2, 5, 14, 21, 8],
+    ["13", "Ud Fermedo", 9, 1, 0, 8, 9, 49, 3],
+    ["14", "S. Vicente Pereira", 9, 0, 0, 9, 6, 67, 0],
+  ],
+  "Campeonato Distrital 1.ª Divisão Sub-15": [
+    ["1", "S. Vicente Pereira", 8, 8, 0, 0, 69, 9, 24],
+    ["2", "Ad Ovarense Fut. \"B\"", 8, 7, 0, 1, 40, 8, 21],
+    ["3", "Juv. Acad. Pessegueirense-Jap", 8, 6, 1, 1, 28, 9, 19],
+    ["4", "Cdc Macieira Cambra", 8, 5, 2, 1, 39, 13, 17],
+    ["5", "Severfintas", 8, 5, 1, 2, 44, 25, 16],
+    ["6", "Gdr Soutelo", 8, 5, 1, 2, 27, 13, 16],
+    ["7", "Ccr Válega", 7, 4, 1, 2, 20, 18, 13],
+    ["8", "Fc Cesarense", 7, 4, 0, 3, 28, 8, 12],
+    ["9", "A.C. Cucujães \"B\"", 8, 3, 3, 2, 17, 20, 12],
+    ["10", "Cl. Estrela Azul", 8, 4, 0, 4, 16, 31, 12],
+    ["11", "Casa Benfica Em Albergaria-A-Velha \"B\"", 8, 3, 1, 4, 19, 25, 10],
+    ["12", "Sc Alba", 8, 3, 0, 5, 16, 27, 9],
+    ["13", "Cd Loureiro", 8, 3, 0, 5, 18, 47, 9],
+    ["14", "Sm Murtoense", 8, 2, 0, 6, 10, 29, 6],
+    ["15", "Gd Fajões", 8, 1, 2, 5, 16, 26, 5],
+    ["16", "Arada Ac", 8, 1, 0, 7, 5, 30, 3],
+    ["17", "Gd São Roque \"B\"", 8, 0, 2, 6, 9, 40, 2],
+    ["18", "Gd Milheiroense", 8, 0, 0, 8, 11, 54, 0],
+  ],
+  "Campeonato Distrital Sub-13 Futebol de 9": [
+    ["1", "Sc Alba", 9, 6, 1, 2, 28, 21, 19],
+    ["2", "Fc Cesarense", 7, 6, 0, 1, 25, 8, 18],
+    ["3", "Ccr Válega", 8, 5, 2, 1, 27, 15, 17],
+    ["4", "A.C. Cucujães", 8, 4, 1, 3, 20, 10, 13],
+    ["5", "Cl. Estrela Azul", 8, 2, 0, 6, 11, 19, 6],
+    ["6", "Severfintas", 8, 2, 0, 6, 16, 28, 6],
+    ["7", "S. Vicente Pereira", 8, 1, 0, 7, 10, 36, 3],
+  ],
+};
+
+/* ---- Equipas principais ---- */
+const EQUIPAS=[{id:"senior",nome:"Futebol Sénior",info:"Equipa principal. Subiu em abril de 2026 e joga no Campeonato SABSEG 2026/27 (AF Aveiro)."},{id:"s23",nome:"Sub-23",info:"Equipa sénior de Sub-23. Plantel junto ao da equipa principal."}];
+
+/* ---- Notícias (a mais recente primeiro). t: título | d: data | c: texto ---- */
+const NOTICIAS=[
+{t:"Derrota pesada em Fiães",d:"2026-11-22",c:"Na 12.ª jornada do Campeonato SABSEG, o São Vicente Pereira perdeu por 7-1 no Estádio Bolhão, em casa do Fiães SC. O golo dos Corvos foi marcado por Luís Pinto, aos 81 minutos. A equipa joga a próxima jornada, a 29 de novembro, com a UD Mourisquense. Fonte: relatório oficial do jogo."},
+{t:"Derrota em casa frente ao GD São Roque",d:"2026-11-05",c:"Na 10.ª jornada do Campeonato SABSEG, o São Vicente Pereira perdeu pela primeira vez no Dr. Oliveira Santos esta época. O GD São Roque marcou quatro golos, três deles na segunda parte, e a equipa desceu para o 9.º lugar. Fonte: Rádio AVfm."},
+{t:"Corvos regressam ao Campeonato SABSEG",d:"2026-04-30",c:"Com uma vitória sobre o GD Mealhada, a quinta consecutiva, o São Vicente Pereira garantiu a subida ao Campeonato SABSEG, então treinado por Joel Rodrigues. Fonte: Rádio AVfm."}
+];
+
+/* ---- Plantel de Seniores e Sub-23 (nomes completos, segundo a FPF) ---- */
+const SEN=[
+  "André Miguel Neves Godinho",
+  "André Rodrigues Pinhal",
+  "André Simão Gomes Pinto",
+  "Bruno Oliveira Rocha",
+  "Diogo Sá Rocha",
+  "Eduardo Marques de Castro",
+  "Frederico Gil Ferreira Marques",
+  "Gabriel Rodrigues da Silva",
+  "Gonçalo José Aires Moreira",
+  "Gonçalo Reis Pinho",
+  "Gonçalo Ribeiro Lei",
+  "Gonçalo Silva Gomes",
+  "Guilherme Oliveira Conceição",
+  "Gustavo Miguel Pinto Ferreira Silva",
+  "Hugo Alves Malheiro",
+  "João Carlos Duarte Dias",
+  "João Guilherme Marcelino Dias Trigo Alves",
+  "João Henrique Gomes Sousa",
+  "João Miguel Oliveira Ruela",
+  "João Pedro Ferreira Silva",
+  "João Pedro Silva Carvalho",
+  "Jorge Ricardo Teixeira Santos",
+  "José Rodrigo Oliveira Gonçalves",
+  "Luís Guilherme Pinhal Duarte",
+  "Luís Soares Pinto",
+  "Manuel Borga Oliveira Vasques",
+  "Martim Cardoso Goyanes Machado",
+  "Martim Couto Vale Freitas",
+  "Martim Silva Ferreira",
+  "Miguel Ângelo Santos Silva",
+  "Miguel Ângelo Silva Ribeiro",
+  "Miguel Bruno Rodrigues Tavares",
+  "Nuno Gabriel Oliveira Dias Melo",
+  "Nuno Tiago Dias Fernandes",
+  "Pedro Henrique Assunção Souza",
+  "Rafael Miguel Soares Fazenda",
+  "Renato Silva Pires Almeida",
+  "Rodrigo Teixeira Gomes",
+  "Salvador Velhote Moura",
+  "Stéphane Vilar Bastos",
+  "Tiago Fernandes Oliveira Silva Lopes",
+  "Tiago Machado Robalinho",
+  "Vasco Cardoso Magalhães Campos",
+  "Vasco Vasconcelos Matos",
+];
+
+/* ---- Escalões de formação: id, nome, idade e plantel (só primeiro e último nome) ---- */
+const ESC=[
+  {id:"sub19", nome:"Juniores", idade:"Sub-19",
+    j:["Afonso Dias", "Domingos Pinho", "Gonçalo Marinheiro", "Gonçalo Santos", "Lucas Almeida", "Martim Medina", "Martim Brandão", "Martim Almeida", "Matias Azevedo", "Rafael Gonçalves", "Ricardo Vieira", "Rodrigo Silva", "Rodrigo Carvalho", "Victor Borges", "Xavier Gomes Silva", "Xavier Teques Silva"]},
+  {id:"sub17", nome:"Juvenis", idade:"Sub-17",
+    j:["Duarte Teixeira Duarte", "Duarte Ferreira", "Francisco Santos", "Gabriel Fernandes", "Gabriel Santos", "Lucas Valente", "Lucas Andrade", "Martim Rocha", "Rodrigo Almeida", "Rúben Gonçalves", "Tiago Fernandes"]},
+  {id:"sub15", nome:"Iniciados", idade:"Sub-15",
+    j:["Afonso Pereira", "Alexandre Franco", "André Reis", "Bruno Soares", "Danilo Ferreira", "Gustavo Lopes", "João Dias", "Martim Santos", "Rodrigo Aires Silva", "Rodrigo Duarte Ferreira Silva", "Rodrigo Pereira", "Rodrigo Dias", "Simão Silva", "Vasco Silva"]},
+  {id:"sub13", nome:"Infantis", idade:"Sub-13",
+    j:["Danniel Rocha", "Davi Silva", "Diego Santos", "Ema Dias", "Gabriel Pereira", "Guilherme Santos", "João Aniceto", "Leandro Correia", "Lívia Groke", "Manuel Azevedo", "Nicolas Garcia", "Pedro Silva", "Rafael Godinho", "Rodrigo Almeida", "Samuel Abreu", "Santiago Sousa", "Santiago Santos"]},
+  {id:"sub10", nome:"Benjamins", idade:"Sub-10",
+    j:["Dinis Ferreira", "Dinis Pereira", "Duarte Andrade", "Eduardo Rocha", "Gabriel Ferreira", "Gonçalo Costa", "Gustavo Oliveira", "Gustavo Braga", "Henrique Silva", "Lucas Gomes", "Marcos Andrade", "Martim Laranjeira", "Martim Silva", "Miguel Martins", "Santiago Andrade", "Tomás Godinho"]},
+  {id:"sub8", nome:"Traquinas", idade:"Sub-8",
+    j:["Afonso Sousa", "Danny Dias", "Dinis Rodrigues", "Gonçalo Oliveira", "Gonçalo Silva", "João Santos", "Kevin Silva", "Lucas Pereira", "Pedro Silva", "Pedro Dias", "Rodrigo Abreu", "Rodrigo Valente", "Rodrigo Paiva", "Salvador Costa", "Simão Laranjeira", "Simão Silva"]},
+  {id:"sub6", nome:"Petizes", idade:"Sub-6",
+    j:["Afonso Andrade", "Bruno Henriques", "Duarte Correia", "Dylan Silva", "Gonçalo Nunes", "Guilherme Rocha", "Lourenço Costa", "Salvador Rocha", "Sam Santos"]},
+];
+
+/* ---- Categorias da galeria e menu de navegação ---- */
+const GAL=["Equipa sénior","Formação","Jogos","Treinos","Eventos","Instalações"];
+const ROTAS=[["inicio","Início"],["clube","O Clube"],["senior","Sénior"],["formacao","Formação"],["jogos","Jogos"],["classificacoes","Classificações"],["noticias","Notícias"],["galeria","Galeria"],["contactos","Contactos"]];

@@ -1,0 +1,60 @@
+/* ===== 1. VARIÁVEIS DE COR (tema claro e escuro) =====
+   Cores do clube tiradas do emblema: azul-marinho (--pr) e laranja (--ac). */
+:root{--bg:#f1f5fa;--sf:#fff;--tx:#0b1030;--mu:#566078;--ln:#d5dde8;--pr:#050c3a;--ac:#ee5224;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#070b2a;--sf:#0e1546;--tx:#eef1f8;--mu:#a3acc8;--ln:#1f2a66;--pr:#030620;--ac:#ff6a3a}}
+:root[data-theme="dark"]{--bg:#070b2a;--sf:#0e1546;--tx:#eef1f8;--mu:#a3acc8;--ln:#1f2a66;--pr:#030620;--ac:#ff6a3a}
+
+/* ===== 2. BASE ===== */
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--pr);z-index:10}
+h1,h2,h3{font-family:"Arial Narrow","Segoe UI",sans-serif;text-transform:uppercase;letter-spacing:.02em;line-height:1.1;margin:0 0 .5em}
+a{color:inherit}
+
+/* ===== 3. CABEÇALHO E NAVEGAÇÃO ===== */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--pr);color:#fff}
+.bar{max-width:1100px;margin:auto;display:flex;align-items:center;gap:16px;padding:10px 20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700}
+.crest{height:46px;width:auto}
+nav{display:flex;gap:2px;flex-wrap:wrap;margin-left:auto}
+nav a{padding:7px 11px;border-radius:6px;text-decoration:none;font-size:14px;color:#d5dbe6}
+nav a:hover,nav a.on{background:rgba(255,255,255,.12);color:#fff}
+
+/* ===== 4. CONTEÚDO PRINCIPAL ===== */
+main{max-width:1100px;margin:auto;padding:28px 20px 60px;min-height:60vh}
+
+/* ===== 5. BANNER DA PÁGINA INICIAL ===== */
+.hero{background:linear-gradient(120deg,var(--pr),#142073);color:#fff;border-radius:14px;padding:44px 32px;margin-bottom:28px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;border:34px solid rgba(238,82,36,.5)}
+.hero h1{font-size:clamp(32px,6vw,58px)}.hero p{max-width:560px;color:#d5dbe6}
+.tag{display:inline-block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ac);font-weight:700;margin-bottom:6px}
+.hero .tag{color:#ff9a73}.herologo{position:absolute;right:36px;top:50%;transform:translateY(-50%);height:78%;max-height:300px;z-index:1}.hero>*:not(.herologo){position:relative;z-index:2}@media(max-width:700px){.herologo{display:none}}@media(min-width:701px){.hero>*:not(.herologo){max-width:calc(100% - 330px)}}
+
+/* ===== 6. GRELHA, CARTÕES, BOTÕES ===== */
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:20px}
+.card h3{font-size:18px}.mu{color:var(--mu)}
+.score{font-size:34px;font-weight:800;font-family:"Arial Narrow",sans-serif}
+.pill{display:inline-block;font-size:12px;padding:2px 9px;border-radius:99px;background:var(--bg);border:1px solid var(--ln);color:var(--mu)}
+.pill.ok{color:#127a3c;border-color:#127a3c}
+.empty{border:1px dashed var(--ln);border-radius:12px;padding:22px;color:var(--mu);background:var(--sf)}
+.btn{display:inline-block;background:var(--ac);color:#fff;border:0;border-radius:8px;padding:10px 18px;font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;border:1px solid currentColor}
+
+/* ===== 7. TABELAS E FILTROS ===== */
+table{width:100%;border-collapse:collapse;background:var(--sf);border:1px solid var(--ln);border-radius:12px;overflow:hidden}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--ln);font-size:15px}th{font-size:12px;text-transform:uppercase;color:var(--mu)}
+.wrap{overflow-x:auto}
+.filters{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+select,input,textarea{font:inherit;padding:9px 12px;border-radius:8px;border:1px solid var(--ln);background:var(--sf);color:var(--tx);width:100%}
+.filters select{width:auto;min-width:200px}
+label{display:block;font-weight:600;margin:12px 0 4px}
+
+/* ===== 8. FOTOS RESERVADAS, TÍTULOS DE SECÇÃO, FICHAS ===== */
+.ph{aspect-ratio:4/3;border-radius:10px;background:repeating-linear-gradient(135deg,var(--bg),var(--bg) 10px,var(--ln) 10px,var(--ln) 11px);display:grid;place-items:center;color:var(--mu);font-size:13px;text-align:center;padding:10px}
+h2.sec{font-size:28px;margin:34px 0 14px}h2.sec:first-child{margin-top:0}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0}dt{color:var(--mu)}dd{margin:0}
+
+/* ===== 9. RODAPÉ E ECRÃS PEQUENOS ===== */
+footer{background:var(--pr);color:#aab4c4;padding:28px 20px;font-size:14px}.fi{max-width:1100px;margin:auto;display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between}
+@media(max-width:640px){nav{margin-left:0}.hero{padding:30px 20px}}
