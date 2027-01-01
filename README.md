@@ -1,4 +1,3 @@
-[dados.js](https://github.com/user-attachments/files/36940290/dados.js)
 [README.md](https://github.com/user-attachments/files/36940204/README.md)
 # Website do A.R.C. São Vicente Pereir
 Website do clube de futebol **A.R.C. São Vicente Pereira** (Associação Recreativa e Cultural de São Vicente Pereira), de São Vicente de Pereira Jusã, Ovar, fundado em 1976.
@@ -52,17 +51,13 @@ Protótipo funcional do *front-end* (TP1). Previsto para a fase seguinte:
 
 ## Proteção de dados
 
-Dos atletas menores de idade são publicados apenas o primeiro e o último nome. Não são publicadas datas de nascimento nem fotografias sem autorização dos encarregados de educação.
+Dos atletas menores de idade são publicados apenas o primeiro e o último nome.
 
 ## Fontes dos dados
 
 Federação Portuguesa de Futebol (resultados.fpf.pt), AFA TV, Zerozero e fotografias e emblema fornecidos pelo clube.
 
 ## Autor
-[app.js](https://github.com/user-attachments/files/36940291/app.js)
-[imagens.js](https://github.com/user-attachments/files/36940294/imagens.js)
-[index.html](https://github.com/user-attachments/files/36940293/index.html)
-[style.css](https://github.com/user-attachments/files/36940292/style.css)
 
 Rodrigo Silva, 12.º G, Agrupamento de Escolas Dr. Serafim Leite, ano letivo 2026/2027.
 
