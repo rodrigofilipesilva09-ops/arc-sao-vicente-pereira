@@ -47,10 +47,6 @@ Protótipo funcional do *front-end* (TP1). Previsto para a fase seguinte:
 - [ ] Fotografias de equipas e jogadores, com autorização
 - [ ] Jogos e classificações dos escalões Sub-10, Sub-8 e Sub-6
 
-## Proteção de dados
-
-Dos atletas menores de idade são publicados apenas o primeiro e o último nome.
-
 ## Fontes dos dados
 
 Federação Portuguesa de Futebol (resultados.fpf.pt), AFA TV, Zerozero e fotografias e emblema fornecidos pelo clube.
@@ -58,5 +54,3 @@ Federação Portuguesa de Futebol (resultados.fpf.pt), AFA TV, Zerozero e fotogr
 ## Autor
 
 Rodrigo Silva, 12.º G, Agrupamento de Escolas Dr. Serafim Leite, ano letivo 2026/2027.
-
-
