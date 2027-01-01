@@ -1,0 +1,23 @@
+# Ficheiros do sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Pastas de editores
+.vscode/
+.idea/
+
+# Ficheiros temporários e registos
+*.log
+*.tmp
+*~
+
+# Cópias de segurança criadas com "git archive"
+*.zip
+
+# Documentos de trabalho que não fazem parte do site
+*.docx
+!docs/*.docx
+
+# Dependências, se o projeto vier a usar Node.js
+node_modules/
